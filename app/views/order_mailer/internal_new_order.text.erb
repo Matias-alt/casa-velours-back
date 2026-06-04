@@ -1,0 +1,10 @@
+Nuevo pedido <%= @order.order_number %>
+
+Estado: <%= @order.status %>
+Cliente: <%= @order.customer_name %> - <%= @order.customer_email %> - <%= @order.customer_phone %>
+Total: <%= number_to_currency(@order.total, unit: "$", precision: 0, delimiter: ".") %>
+
+Productos:
+<% @order.order_items.each do |item| %>
+- <%= item.quantity %> x <%= item.product_name %> (<%= number_to_currency(item.total_price, unit: "$", precision: 0, delimiter: ".") %>)
+<% end %>

@@ -1,0 +1,7 @@
+<h1>Pedido recibido</h1>
+
+<p>Hola <%= @order.customer_name %>, recibimos tu pedido <strong><%= @order.order_number %></strong>.</p>
+
+<p>Total: <strong><%= number_to_currency(@order.total, unit: "$", precision: 0, delimiter: ".") %></strong></p>
+
+<p>Te contactaremos para coordinar cualquier detalle adicional.</p>

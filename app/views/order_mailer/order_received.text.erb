@@ -1,0 +1,7 @@
+Pedido recibido
+
+Hola <%= @order.customer_name %>, recibimos tu pedido <%= @order.order_number %>.
+
+Total: <%= number_to_currency(@order.total, unit: "$", precision: 0, delimiter: ".") %>
+
+Te contactaremos para coordinar cualquier detalle adicional.
